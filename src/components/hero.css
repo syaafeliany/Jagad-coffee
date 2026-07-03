@@ -1,0 +1,144 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 100px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 900px 500px at 85% 20%, rgba(201, 124, 61, 0.16), transparent 60%),
+    var(--bg);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: clamp(3rem, 7vw, 5.6rem);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--crema);
+  margin: 6px 0 22px;
+}
+
+.hero-text p {
+  max-width: 480px;
+  color: var(--cream-dim);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img {
+  max-width: 420px;
+  width: 100%;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.45));
+}
+
+.steam {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.steam-path {
+  stroke: var(--crema);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  fill: none;
+  stroke-dasharray: 40 30;
+  animation: rise 5s ease-in-out infinite;
+}
+
+.steam-2 {
+  animation-delay: 0.6s;
+}
+.steam-3 {
+  animation-delay: 1.2s;
+}
+
+@keyframes rise {
+  0% {
+    stroke-dashoffset: 140;
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.3;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+.socials-rail {
+  position: absolute;
+  left: 40px;
+  bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.socials-rail a {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.socials-rail a:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 36px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--cream-dim);
+  animation: bob 2.4s ease-in-out infinite;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-text p {
+    margin-inline: auto;
+  }
+  .socials-rail {
+    display: none;
+  }
+}

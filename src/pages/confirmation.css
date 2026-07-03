@@ -1,0 +1,34 @@
+.confirmation-page {
+  padding-top: 160px;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+}
+
+.confirmation-card {
+  text-align: center;
+  max-width: 460px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 52px;
+}
+
+.confirmation-icon {
+  font-size: 3rem;
+  color: var(--success);
+  margin-bottom: 14px;
+  display: block;
+}
+
+.confirmation-card p {
+  color: var(--cream-dim);
+  margin: 12px 0 20px;
+}
+
+.confirmation-id {
+  font-family: var(--font-display);
+  color: var(--crema);
+  margin-bottom: 26px;
+  letter-spacing: 0.04em;
+}
