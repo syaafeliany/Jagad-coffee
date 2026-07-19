@@ -29,29 +29,3 @@ src/
   data/         -> data produk kopi
 public/img/     -> aset gambar dari proyek asli
 ```
-
-`src/services/api.js` sengaja dibuat mengembalikan `Promise` seperti
-`fetch()` sungguhan. Jadi kalau nanti mau disambungkan ke backend asli
-(Express/Laravel/dst), yang perlu diganti hanya isi fungsi di file ini —
-komponen yang memanggilnya tidak perlu diubah sama sekali.
-
-## Menjalankan secara lokal
-
-Butuh [Node.js](https://nodejs.org) versi 18 ke atas.
-
-```bash
-npm install
-npm run dev
-```
-
-Buka `http://localhost:5173`.
-
-Untuk build produksi:
-
-```bash
-npm run build
-npm run preview
-```
-vercel login
-vercel        # deploy preview
-vercel --prod # de
