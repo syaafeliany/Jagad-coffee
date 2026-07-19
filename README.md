@@ -52,45 +52,6 @@ Untuk build produksi:
 npm run build
 npm run preview
 ```
-
-## Deploy ke Vercel
-
-**Cara termudah (tanpa command line):**
-
-1. Push folder ini ke repository GitHub baru.
-2. Buka [vercel.com](https://vercel.com) → **Add New Project** → import
-   repo tersebut.
-3. Vercel otomatis mendeteksi ini proyek Vite. Pastikan pengaturannya:
-   - Framework Preset: **Vite**
-   - Build Command: `npm run build`
-   - Output Directory: `dist`
-4. Klik **Deploy**. Selesai — file `vercel.json` yang sudah disertakan akan
-   menangani routing SPA (supaya refresh di `/cart` atau `/login` tidak 404).
-
-**Lewat CLI (kalau lebih suka terminal):**
-
-```bash
-npm install -g vercel
 vercel login
 vercel        # deploy preview
-vercel --prod # deploy production
-```
-
-## Catatan penting
-
-- Login/register di sini **mock**, disimpan di `localStorage` browser
-  (bukan database sungguhan) — sesuai pilihan yang kamu ambil. Ini cukup
-  untuk demo/portofolio, tapi jelaskan di CV/portofolio bahwa ini adalah
-  simulasi client-side, bukan sistem auth production.
-- Kode voucher contoh yang aktif: `JAGAD10`, `WELCOME15`, `GAYO20`.
-- Karena semua data ada di browser, cart/akun akan berbeda-beda per
-  perangkat/browser (tidak sinkron lintas device) — ini konsekuensi wajar
-  dari "tanpa backend nyata".
-
-## Kenapa direwrite ke React (bukan tetap PHP)?
-
-Proyek asli berbasis PHP + MySQL (server-side rendering, session-based
-auth). Vercel tidak mendukung PHP + MySQL persisten secara native, dan yang
-lebih penting: posisi yang kamu lamar (Frontend Software Engineer, React)
-menilai kemampuan React — komponen, state management, dan integrasi API di
-sisi client. Versi ini dibangun untuk menunjukkan hal itu secara langsung.
+vercel --prod # de
